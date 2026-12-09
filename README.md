@@ -6,7 +6,6 @@ Damn Vulnerable Web Services is a vulnerable application with a web service and 
 ![DVWS](https://github.com/snoopysecurity/Public/blob/master/dvws/dvws.png)
 
 This vulnerable application contains the following API/Web Service vulnerabilities:
-
 * Insecure Direct Object Reference
 * Horizontal Access Control Issues
 * Vertical Access Control Issues
